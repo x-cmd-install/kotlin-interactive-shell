@@ -14,14 +14,14 @@ x install kotlin-interactive-shell
 
 ## Code insight
 
-Total: **26,794** lines of code across **81** files in the top 5 languages.
+Total: **26,766** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 20,642 | 1,381 | 413 | 3 |
 | Kotlin | 5,107 | 63 | 1,263 | 69 |
 | Xml | 586 | 8 | 10 | 4 |
-| Sh | 222 | 65 | 38 | 3 |
+| Sh | 220 | 64 | 35 | 2 |
 | Batch | 178 | 0 | 42 | 2 |
 
 ## Source
@@ -31,8 +31,8 @@ Total: **26,794** lines of code across **81** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.0` (2026-10-23)
-- **Last commit**: 2026-10-23
+- **Latest**: `v0.6.1` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 1
 
 ## Popularity
@@ -41,24 +41,24 @@ Total: **26,794** lines of code across **81** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 38 · **Open PRs**: 0 · **Closed issues**: 68 · **Open issues**: 19 · **Commits**: 370
+- **Releases**: 16 · **Merged PRs**: 38 · **Open PRs**: 0 · **Closed issues**: 68 · **Open issues**: 19 · **Commits**: 375
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 1 | 1 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-11 | 1 | 1 | 0 | 0 | 0 | 13 |
-| last180d | 2026-06-13 | 1 | 1 | 0 | 0 | 0 | 13 |
-| 360d | 2025-12-15 | 1 | 1 | 0 | 0 | 0 | 13 |
-| last720d | 2024-12-20 | 1 | 2 | 0 | 0 | 0 | 14 |
+| 30d | 2026-11-11 | 1 | 0 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-12 | 2 | 1 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-12 | 2 | 1 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-14 | 2 | 1 | 0 | 0 | 0 | 18 |
+| 360d | 2025-12-16 | 2 | 1 | 0 | 0 | 0 | 18 |
+| last720d | 2024-12-21 | 2 | 2 | 0 | 0 | 0 | 19 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ki-archive.zip](https://github.com/Kotlin/kotlin-interactive-shell/releases/download/v0.6.0/ki-archive.zip) | 66.9 MiB | `other` |
+| [ki-archive.zip](https://github.com/Kotlin/kotlin-interactive-shell/releases/download/v0.6.1/ki-archive.zip) | 66.9 MiB | `other` |
 
 ## Improve this data
 
@@ -69,4 +69,4 @@ Install metadata for kotlin-interactive-shell lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:33:21Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:38:25Z._
