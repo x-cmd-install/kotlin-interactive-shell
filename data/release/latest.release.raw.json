@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 70109840,
       "digest": "sha256:f6e16453ce74301d6df057ba835905d189bce06dc476f114a3442695ff850d1c",
-      "download_count": 67,
+      "download_count": 80,
       "created_at": "2026-12-11T15:48:01Z",
       "updated_at": "2026-12-11T15:48:07Z",
       "browser_download_url": "https://github.com/Kotlin/kotlin-interactive-shell/releases/download/v0.6.1/ki-archive.zip"
@@ -76,5 +76,17 @@
   "tarball_url": "https://api.github.com/repos/Kotlin/kotlin-interactive-shell/tarball/v0.6.1",
   "zipball_url": "https://api.github.com/repos/Kotlin/kotlin-interactive-shell/zipball/v0.6.1",
   "body": "## What's Changed\r\n* Update to Kotlin 2.5.0 Release\r\n* Fix error reporting check on Windows by @IRus in https://github.com/Kotlin/kotlin-interactive-shell/pull/134\r\n\r\n**Full Changelog**: https://github.com/Kotlin/kotlin-interactive-shell/compare/v0.6.0...v0.6.1",
+  "reactions": {
+    "url": "https://api.github.com/repos/Kotlin/kotlin-interactive-shell/releases/478444443/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
