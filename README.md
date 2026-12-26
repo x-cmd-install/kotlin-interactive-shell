@@ -47,12 +47,12 @@ Total: **26,766** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-25 | 2 | 1 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-27 | 2 | 1 | 0 | 0 | 0 | 19 |
-| 360d | 2025-12-29 | 2 | 1 | 0 | 0 | 0 | 19 |
-| last720d | 2025-01-03 | 2 | 2 | 0 | 0 | 0 | 20 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-27 | 2 | 1 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-29 | 2 | 1 | 0 | 0 | 0 | 19 |
+| 360d | 2025-12-31 | 2 | 1 | 0 | 0 | 0 | 19 |
+| last720d | 2025-01-05 | 2 | 2 | 0 | 0 | 0 | 20 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for kotlin-interactive-shell lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:26Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:55:52Z._
