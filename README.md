@@ -37,7 +37,7 @@ Total: **26,766** lines of code across **80** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 614 · **Forks**: 42 · **Open issues**: 87 · **Contributors**: 45
+- **Stars**: 613 · **Forks**: 42 · **Open issues**: 87 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **26,766** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 0 | 0 | 0 | 6 |
-| last60d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 6 |
-| 90d | 2026-10-03 | 2 | 1 | 0 | 0 | 0 | 19 |
-| last180d | 2026-07-05 | 2 | 1 | 0 | 0 | 0 | 19 |
-| 360d | 2026-01-06 | 2 | 1 | 0 | 0 | 0 | 19 |
-| last720d | 2025-01-11 | 2 | 2 | 0 | 0 | 0 | 20 |
+| 30d | 2026-12-03 | 1 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-03 | 1 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-10-04 | 2 | 1 | 0 | 0 | 0 | 19 |
+| last180d | 2026-07-06 | 2 | 1 | 0 | 0 | 0 | 19 |
+| 360d | 2026-01-07 | 2 | 1 | 0 | 0 | 0 | 19 |
+| last720d | 2025-01-12 | 2 | 2 | 0 | 0 | 0 | 20 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for kotlin-interactive-shell lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:46Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:35:41Z._
